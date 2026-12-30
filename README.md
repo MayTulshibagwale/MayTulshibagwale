@@ -39,7 +39,7 @@ I'm a computer science graduate of Texas Tech University with a math minor and a
 |---|---|---|
 | **[Privacy Shield Auditor](https://github.com/MayTulshibagwale/privacy-shield-auditor)** | Chrome extension that grades websites A to F on privacy and names their trackers | Python, Flask, JavaScript |
 | **NYC Airbnb Market Analysis** (team) | Dashboard on 41,500+ listings, showing new host sign-ups fell about 64% year over year in Q2 2020 | Tableau |
-| **Formula 1 Weather & Prediction Markets** (team) | Merges four public APIs into 1,398 driver-race records to test whether favorites do worse in wet races | Python, pandas |
+| **[Formula 1 Weather & Prediction Markets](https://github.com/MayTulshibagwale/f1-weather-market-analysis)** (team) | Compares Polymarket win odds with race results, weather and tyre data to see how well markets predict races, especially in the rain | Python, pandas, JavaScript | | Merges four public APIs into 1,398 driver-race records to test whether favorites do worse in wet races | Python, pandas |
 | **Bird Distribution & Tracking System** (team capstone) | Web platform for reporting bird sightings, with a chatbot that answers questions from the data | MySQL, Python, Gemini API |
 
 ## Reach Me
