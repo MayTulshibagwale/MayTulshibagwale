@@ -40,6 +40,7 @@ I'm a computer science graduate of Texas Tech University with a math minor and a
 | **NYC Airbnb Market Analysis** (team) | Dashboard on 41,500+ listings, showing new host sign-ups fell about 64% year over year in Q2 2020 | Tableau |
 | **[Formula 1 Weather & Prediction Markets](https://github.com/MayTulshibagwale/f1-weather-market-analysis)** (team) | Compares Polymarket win odds with race results, weather and tyre data to see how well markets predict races, especially in the rain | Python, pandas, JavaScript |
 | **[Bird Distribution & Migration Database](https://github.com/MayTulshibagwale/bird-distribution-database)** (my part of a team capstone) | Turns 2.18 million bird records into monthly counts by US state to show how birds migrate | MySQL, Python, eBird API |
+| **[EV Crash Report Database](https://github.com/MayTulshibagwale/ev-crash-report-database)** (team) | MySQL database that rejects incomplete or impossible crash reports using constraints and triggers | MySQL, SQL |
 
 ## Reach Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/maytulshibagwale)
