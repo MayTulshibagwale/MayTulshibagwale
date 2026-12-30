@@ -1,12 +1,46 @@
-- 👋 Hi, I’m Mrunmayee (May) Tulshibagwale
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning SQL
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm May 👋
 
-<!---
-MayTulshibagwale/MayTulshibagwale is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a computer science graduate of Texas Tech University with a math minor and a Data Analytics Certificate from Rawls College of Business.
+
+## About Me
+- 📊 **What I do:** I clean messy data, check that it can be trusted, and turn it into dashboards and clear answers.
+- 🔍 **What interests me:** AI, data privacy and tech policy, especially how companies collect and use people's data. That's what my Privacy Shield Auditor project looks at.
+- 🇬🇧 **Experience:** I interned in London in AI research and data insights, working on surveys, compensation benchmarking and executive reports. I've also built hotel performance dashboards in SQL and Metabase.
+- 💻 **Community:** I was involved with Major League Hacking at Texas Tech.
+- 💼 **Open to:** data analytics roles and collaborations.
+- ⚡ **Outside of tech:** I love traveling, exploring new cities, baking and building LEGO sets.
+
+## Tech Stack
+
+**Languages & Libraries**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+
+**Databases & Cloud**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+
+**Visualization & Tools**
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat)
+![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Featured Work
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Privacy Shield Auditor](https://github.com/MayTulshibagwale/privacy-shield-auditor)** | Chrome extension that grades websites A to F on privacy and names their trackers | Python, Flask, JavaScript |
+| **NYC Airbnb Market Analysis** (team) | Dashboard on 41,500+ listings, showing new host sign-ups fell about 64% year over year in Q2 2020 | Tableau |
+| **Formula 1 Weather & Prediction Markets** (team) | Merges four public APIs into 1,398 driver-race records to test whether favorites do worse in wet races | Python, pandas |
+| **Bird Distribution & Tracking System** (team capstone) | Web platform for reporting bird sightings, with a chatbot that answers questions from the data | MySQL, Python, Gemini API |
+
+## Reach Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/maytulshibagwale)
