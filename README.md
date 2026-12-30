@@ -6,7 +6,6 @@ I'm a computer science graduate of Texas Tech University with a math minor and a
 - 📊 **What I do:** I clean messy data, check that it can be trusted, and turn it into dashboards and clear answers.
 - 🔍 **What interests me:** AI, data privacy and tech policy, especially how companies collect and use people's data. That's what my Privacy Shield Auditor project looks at.
 - 🇬🇧 **Experience:** I interned in London in AI research and data insights, working on surveys, compensation benchmarking and executive reports. I've also built hotel performance dashboards in SQL and Metabase.
-- 💻 **Community:** I was involved with Major League Hacking at Texas Tech.
 - 💼 **Open to:** data analytics roles and collaborations.
 - ⚡ **Outside of tech:** I love traveling, exploring new cities, baking and building LEGO sets.
 
@@ -39,7 +38,7 @@ I'm a computer science graduate of Texas Tech University with a math minor and a
 |---|---|---|
 | **[Privacy Shield Auditor](https://github.com/MayTulshibagwale/privacy-shield-auditor)** | Chrome extension that grades websites A to F on privacy and names their trackers | Python, Flask, JavaScript |
 | **NYC Airbnb Market Analysis** (team) | Dashboard on 41,500+ listings, showing new host sign-ups fell about 64% year over year in Q2 2020 | Tableau |
-| **[Formula 1 Weather & Prediction Markets](https://github.com/MayTulshibagwale/f1-weather-market-analysis)** (team) | Compares Polymarket win odds with race results, weather and tyre data to see how well markets predict races, especially in the rain | Python, pandas, JavaScript | | Merges four public APIs into 1,398 driver-race records to test whether favorites do worse in wet races | Python, pandas |
+| **[Formula 1 Weather & Prediction Markets](https://github.com/MayTulshibagwale/f1-weather-market-analysis)** (team) | Compares Polymarket win odds with race results, weather and tyre data to see how well markets predict races, especially in the rain | Python, pandas, JavaScript |
 | **Bird Distribution & Tracking System** (team capstone) | Web platform for reporting bird sightings, with a chatbot that answers questions from the data | MySQL, Python, Gemini API |
 
 ## Reach Me
