@@ -28,6 +28,7 @@ I'm a computer science graduate of Texas Tech University with a math minor and a
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat)
 ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat&logo=looker&logoColor=white)
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -36,6 +37,7 @@ I'm a computer science graduate of Texas Tech University with a math minor and a
 
 | Project | What it does | Built with |
 |---|---|---|
+| **[Enterprise Flight Analytics Platform](https://github.com/MayTulshibagwale/enterprise-flight-analytics)** | Models 33M+ U.S. flights as a star schema, runs 12 data quality tests and shows airline and airport delays in a dashboard | BigQuery, SQL, Python, Looker Studio |
 | **[Privacy Shield Auditor](https://github.com/MayTulshibagwale/privacy-shield-auditor)** | Chrome extension that grades websites A to F on privacy and names their trackers | Python, Flask, JavaScript |
 | **[NYC Airbnb Market Analysis](https://github.com/MayTulshibagwale/nyc-airbnb-market-analysis)** (team) | Dashboard on 41,500+ listings, showing new host sign-ups fell about 64% year over year in Q2 2020 | Tableau |
 | **[Formula 1 Weather & Prediction Markets](https://github.com/MayTulshibagwale/f1-weather-market-analysis)** (team) | Compares Polymarket win odds with race results, weather and tyre data to see how well markets predict races, especially in the rain | Python, pandas, JavaScript |
